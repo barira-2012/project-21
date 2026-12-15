@@ -33,23 +33,22 @@
 </head>
 
 <body>
-
     <h1>Multiplication Using Function</h1>
-    <p>Click the button to multiply a number by 2 using a JavaScript function.</p>
+    <p>Click the button to multiply a number by 5 using a JavaScript function.</p>
 
-    <button onclick="multiply(4, 2)">Click Me!</button>
+    <button onclick="multiply(4)">Click Me!</button>
     <p id="result"></p>
 
     <script>
         function multiply(a, b) {
             if (b === undefined) {
-                b = 2;
+                alert("The value of b is undefined");
+                b = 5;
             }
             var result = a * b;
             document.getElementById("result").innerHTML = result;
         }
     </script>
-
 </body>
 
 </html>
